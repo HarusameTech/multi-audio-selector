@@ -11,7 +11,7 @@
 調達先が LCSC のものは PCBA 実装に対応しています。
 
 | 部品番号 | 部品名 | 個数 | 定数・特性・型番 | 調達先 | 調達コード・リンク |
-|----:|----:|----:|----:|----:|----:|
+|----:|:----|----:|----:|----:|----:|
 | C1 ~ C6 | 積層セラミックコンデンサ | 6 | 0.1uF | LCSC | [C85864](<https://www.lcsc.com/product-detail/C85864.html>) |
 | C7 ~ C9 | 積層セラミックコンデンサ | 3 | 0.27uF | LCSC | [C113845](<https://www.lcsc.com/product-detail/C113845.html>) |
 | C10 ~ C15 | 積層セラミックコンデンサ | 6 | 10uF | LCSC | [C576517](<https://www.lcsc.com/product-detail/C576517.html>) |
@@ -46,8 +46,8 @@
 | ヒューズホルダ | 1 | MF-524M | 秋月電子通商 | [107079](<https://akizukidenshi.com/catalog/g/g107079/>) |
 | ガラス管ヒューズ | 1 | MF61NR 250V2A 32mm | 秋月電子通商 | [107136](<https://akizukidenshi.com/catalog/g/g107136/>) |
 | DC プラグ | 1 | 5.5mm / 2.1mm | 秋月電子通商 | [106712](<https://akizukidenshi.com/catalog/g/g106712/>) |
-| 電源スイッチ | 1 | オルタネート型プッシュスイッチ | 秋月電子通商 | [115664](<https://akizukidenshi.com/catalog/g/g115664/>) |
-| 操作スイッチ | 1 | モーメンタリ型プッシュスイッチ | 秋月電子通商 | [104581](<https://akizukidenshi.com/catalog/g/g104581/>) |
+| プッシュスイッチ | 1 | オルタネート型 | 秋月電子通商 | [115664](<https://akizukidenshi.com/catalog/g/g115664/>) |
+| プッシュスイッチ | 1 | モーメンタリ型 | 秋月電子通商 | [104581](<https://akizukidenshi.com/catalog/g/g104581/>) |
 | コネクタハウジング | 21 | VHR-2N | 秋月電子通商 | [112811](<https://akizukidenshi.com/catalog/g/g112811/>) |
 | コネクタハウジング | 3 | VHR-4N | 秋月電子通商 | [112813](<https://akizukidenshi.com/catalog/g/g112813/>) |
 | コンタクト | 1 | SVH-21T-P1.1 | 秋月電子通商 | [112838](<https://akizukidenshi.com/catalog/g/g112838/>) |
