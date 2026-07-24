@@ -12314,6 +12314,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52895"
+			(at 104.14 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c0492842-3fa2-4d3a-a557-a74081011783")
 		)
@@ -13894,6 +13903,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52895"
+			(at 237.49 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "0ccc50ea-a611-41ab-85a7-d5a82acc27f7")
 		)
@@ -13962,6 +13980,15 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 104.14 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52895"
 			(at 104.14 181.61 0)
 			(effects
 				(font
@@ -14578,6 +14605,15 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 104.14 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52895"
 			(at 104.14 207.01 0)
 			(effects
 				(font
@@ -15583,6 +15619,15 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 237.49 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52895"
 			(at 237.49 292.1 0)
 			(effects
 				(font
@@ -17544,6 +17589,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52895"
+			(at 237.49 317.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "c0ce36fc-894f-44ea-aa63-97be4d8794a1")
 		)
@@ -17688,6 +17742,15 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 104.14 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52895"
 			(at 104.14 130.81 0)
 			(effects
 				(font
@@ -20272,6 +20335,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52895"
+			(at 104.14 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "17ddec58-309c-4b45-9018-1f95a03e5668")
 		)
@@ -20340,6 +20412,15 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 237.49 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52895"
 			(at 237.49 241.3 0)
 			(effects
 				(font
@@ -22038,6 +22119,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52895"
+			(at 111.76 361.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "e4f0323b-e265-4880-92fb-b5500f756b5c")
 		)
@@ -22499,6 +22589,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C52895"
+			(at 104.14 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "6d20e997-a46b-4aa7-9107-2be21e17337e")
 		)
@@ -22807,6 +22906,15 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 172.72 196.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52895"
 			(at 172.72 196.85 0)
 			(effects
 				(font
@@ -25210,6 +25318,15 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 104.14 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C52895"
 			(at 104.14 232.41 0)
 			(effects
 				(font
