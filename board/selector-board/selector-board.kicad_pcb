@@ -1750,7 +1750,8 @@
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U7"
-			(at 3.81 -2.33 0)
+			(at 3.81 -2.33 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "b5da2871-1800-42bb-9cd2-a6034c00fed9")
 			(effects
@@ -3120,7 +3121,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at 0 1.965 90)
+			(at -0.508 1.778 90)
 			(layer "F.SilkS")
 			(uuid "fd3086a3-fb50-41fc-b2dc-6696c45e60e8")
 			(effects
@@ -3348,7 +3349,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J12"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "486b1c82-7e9d-4c86-8337-4bf71417a505")
 			(effects
@@ -4827,7 +4829,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J13"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "ddb5aaf7-caf1-46be-b5fb-005f7b6c55aa")
 			(effects
@@ -10267,7 +10270,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J4"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5d4b2b60-1302-4c30-9028-3221d55e47c8")
 			(effects
@@ -10910,7 +10914,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J9"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "b8bc814c-32a3-44a5-a18d-6d031353b095")
 			(effects
@@ -15914,7 +15919,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J8"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "e1f19dc9-1450-40d2-8faa-a4e5158090c3")
 			(effects
@@ -17108,7 +17114,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J6"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "dc3ed859-6ea9-44af-9395-47b301f30c29")
 			(effects
@@ -19681,7 +19688,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J14"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "56f27c31-72b1-4500-852a-b74defb73651")
 			(effects
@@ -20267,7 +20275,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J3"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "826ab42d-101b-41ab-840a-be0d9936da1a")
 			(effects
@@ -25957,7 +25966,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J2"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "788782fa-f6ff-49ad-8afc-dcac8f090887")
 			(effects
@@ -26317,7 +26327,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J11"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "58459579-7836-4837-ac9e-c8d82c5a9d4c")
 			(effects
@@ -27982,7 +27993,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J5"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "004898cc-c8f0-49d2-9b32-a721d8a6f61c")
 			(effects
@@ -29162,7 +29174,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -1.43 90)
+			(at -0.254 -1.43 90)
 			(layer "F.SilkS")
 			(uuid "201518bb-3e80-401e-aadc-b2e94eabfe78")
 			(effects
@@ -33317,7 +33329,8 @@
 		(descr "JST VH PBT series connector, B2P-VH-B (http://www.jst-mfg.com/product/pdf/eng/eVH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST VH vertical")
 		(property "Reference" "J7"
-			(at 1.98 -4.9 0)
+			(at 1.98 -4.9 180)
+			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "19ae95fa-5469-4333-a85a-e1edcba7d486")
 			(effects
@@ -37779,6 +37792,28 @@
 		(layer "Edge.Cuts")
 		(uuid "862b216c-7b97-4f37-a9ed-a25d7e73ac8d")
 	)
+	(gr_text "IN2"
+		(at 35.56 59.69 180)
+		(layer "F.SilkS" knockout)
+		(uuid "054d5363-5cf5-44ef-9ce2-3d002136819a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "AE-ATMEGA328-MINI"
+		(at 195.58 78.74 0)
+		(layer "F.SilkS" knockout)
+		(uuid "1a8c7b4f-2a6a-4528-9e52-78ef282a7435")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
 	(gr_text "TX"
 		(at 172.72 82.55 0)
 		(layer "F.SilkS")
@@ -37787,6 +37822,17 @@
 			(font
 				(size 1 1)
 				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "EXT SW INPUT"
+		(at 154.432 127 0)
+		(layer "F.SilkS" knockout)
+		(uuid "497323a1-80a7-4232-9c6f-8f9980a60d87")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
 			)
 		)
 	)
@@ -37801,6 +37847,40 @@
 			)
 		)
 	)
+	(gr_text "IN3"
+		(at 157.48 52.07 180)
+		(layer "F.SilkS" knockout)
+		(uuid "58b8993c-de9f-464b-801b-0f16b7156a6f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "Audio Selector Type 4in-2out\nProduct by @HarusameTech"
+		(at 93.98 121.92 0)
+		(layer "F.SilkS")
+		(uuid "606c5c40-0bb5-4e45-a181-496ff2237dc8")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.25)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "IN1"
+		(at 202.946 52.07 180)
+		(layer "F.SilkS" knockout)
+		(uuid "77526dc9-a10d-4a6a-849c-2e349221f427")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
 	(gr_text "VCC"
 		(at 172.72 77.47 0)
 		(layer "F.SilkS" knockout)
@@ -37809,6 +37889,50 @@
 			(font
 				(size 1 1)
 				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "EXTERNAL LED INDICATOR OUTPUT"
+		(at 200.152 127 0)
+		(layer "F.SilkS" knockout)
+		(uuid "a615a983-0ad7-4691-a4c8-a37d66ea8489")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "IN1"
+		(at 66.04 59.69 180)
+		(layer "F.SilkS" knockout)
+		(uuid "b0103509-6867-4fbc-a0fd-937784f43139")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "IN4"
+		(at 134.874 52.07 180)
+		(layer "F.SilkS" knockout)
+		(uuid "b13deb35-dabc-409e-ba6a-930fdb98816f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "SPEAKER SELECTOR"
+		(at 51.054 38.1 180)
+		(layer "F.SilkS" knockout)
+		(uuid "b979e393-98f3-4e00-a531-d251507f4e99")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
 			)
 		)
 	)
@@ -37842,6 +37966,61 @@
 			(font
 				(size 1 1)
 				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "AUDIO / CONTROL OUTPUT"
+		(at 94.996 38.1 180)
+		(layer "F.SilkS" knockout)
+		(uuid "cf9e0b9e-61ab-44f2-8096-8a10dad05f97")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "OUT"
+		(at 50.8 59.69 180)
+		(layer "F.SilkS" knockout)
+		(uuid "d48d2f08-625a-4f1d-959c-4b9934c48deb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "AUDIO / CONTROL INPUT"
+		(at 168.656 38.1 180)
+		(layer "F.SilkS" knockout)
+		(uuid "dd68cab6-5826-48e2-9bc3-cdb63fa9d7d4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "IN2"
+		(at 180.34 52.07 180)
+		(layer "F.SilkS" knockout)
+		(uuid "eb64e503-f014-42ee-9806-a08707e8a5d7")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+		)
+	)
+	(gr_text "PILOT LED OUTPUT"
+		(at 80.772 127 0)
+		(layer "F.SilkS" knockout)
+		(uuid "f5a54568-0ef0-4883-81a1-9ba24bc690b8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
 			)
 		)
 	)
