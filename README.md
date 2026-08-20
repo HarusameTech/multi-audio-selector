@@ -11,11 +11,11 @@
 調達先が LCSC のものは PCBA 実装に対応しています。
 
 | 部品番号 | 部品名 | 個数 | 定数・特性・型番 | 調達先 | 調達コード・リンク |
-|----:|:----|----:|----:|----:|----:|
+|:----|:----|----:|----:|----:|----:|
 | C1 ~ C6 | 積層セラミックコンデンサ | 6 | 0.1uF | LCSC | [C85864](<https://www.lcsc.com/product-detail/C85864.html>) |
 | C7 ~ C9 | 積層セラミックコンデンサ | 3 | 0.27uF | LCSC | [C113845](<https://www.lcsc.com/product-detail/C113845.html>) |
-| C10 ~ C15 | 積層セラミックコンデンサ | 6 | 10uF | LCSC | [C576517](<https://www.lcsc.com/product-detail/C576517.html>) |
-| C16 ~ C22 | 積層セラミックコンデンサ | 7 | 22uF | LCSC | [C65428](<https://www.lcsc.com/product-detail/C65428.html>) |
+| C10 ~ C20 | 積層セラミックコンデンサ | 11 | 10uF | LCSC | [C576517](<https://www.lcsc.com/product-detail/C576517.html>) |
+| C21 ~ C29 | 積層セラミックコンデンサ | 9 | 22uF | LCSC | [C65428](<https://www.lcsc.com/product-detail/C65428.html>) |
 | D1 ~ D6 | ショットキーダイオード | 6 | 20V 0.5A | LCSC | [C23848](<https://www.lcsc.com/product-detail/C23848.html>) |
 | F1 | ポリヒューズ | 1 | 1.6A | 秋月電子通商 | [113586](<https://akizukidenshi.com/catalog/g/g113586/>) |
 | J1 | バレルジャック | 1 | 5.5mm / 2.1mm | 秋月電子通商 | [101604](<https://akizukidenshi.com/catalog/g/g101604>) |
@@ -23,20 +23,21 @@
 | J23 ~ J25 | ピンヘッダ | 3 | VH-4P | 秋月電子通商 | [11281](<https://akizukidenshi.com/catalog/g/g112817/>) |
 | J26 | ピンヘッダ | 1 | 2.54mm 6P | 秋月電子通商 | [101669](<https://akizukidenshi.com/catalog/g/g101669/>) |
 | K1, K2 | リレー | 2 | 2 回路入 C 接点 | 秋月電子通商 | [101228](<https://akizukidenshi.com/catalog/g/g101228/>) |
-| K3 ~ K8 | リレー | 6 | 1 回路入 A 接点 | 秋月電子通商 | [116611](<https://akizukidenshi.com/catalog/g/g116611/>) |
+| K3 ~ K4 | リレー | 2 | 1 回路入 A 接点 | 秋月電子通商 | [116611](<https://akizukidenshi.com/catalog/g/g116611/>) |
 | Q1 | トランジスタ | 1 | 2SC1815 | LCSC | [C727146](<https://www.lcsc.com/product-detail/C727146.html>) |
 | Q2 | トランジスタ | 1 | 2SA1015 | LCSC | [C727147](<https://www.lcsc.com/product-detail/C727147.html>) |
-| Q3 ~ Q15 | MOSFET | 13 | BSS138 | LCSC | [C52895](<https://www.lcsc.com/product-detail/C52895.html>) |
-| R1 ~ R24 | 抵抗 | 24 | 100kΩ | LCSC | [C14675](<https://www.lcsc.com/product-detail/C14675.html>) |
-| R25 ~ R38 | 抵抗 | 14 | 10kΩ | LCSC | [C98220](<https://www.lcsc.com/product-detail/C98220.html>) |
-| R39 ~ R51 | 抵抗 | 13 | 100Ω | LCSC | [C122970](<https://www.lcsc.com/product-detail/C122970.html>) |
+| Q3 ~ Q11 | MOSFET | 9 | BSS138 | LCSC | [C52895](<https://www.lcsc.com/product-detail/C52895.html>) |
+| R1 ~ R9 | 抵抗 | 9 | 100Ω | LCSC | [C122970](<https://www.lcsc.com/product-detail/C122970.html>) |
+| R10 ~ R23 | 抵抗 | 14 | 10kΩ | LCSC | [C98220](<https://www.lcsc.com/product-detail/C98220.html>) |
+| R24 ~ R51 | 抵抗 | 26 | 100kΩ | LCSC | [C14675](<https://www.lcsc.com/product-detail/C14675.html>) |
 | U1 | 電源制御 IC | 1 | TJ7660 | 秋月電子通商 | [112017](<https://akizukidenshi.com/catalog/g/g112017/>) |
 | U2 | レギュレータ | 1 | 7808 | LCSC | [C18221171](<https://www.lcsc.com/product-detail/C18221171.html>) |
 | U3 | レギュレータ | 1 | 7908 | LCSC | [C128057](<https://www.lcsc.com/product-detail/C128057.html>) |
 | U4 | レギュレータ | 1 | 7805 | LCSC | [C110908](<https://www.lcsc.com/product-detail/C110908.html>) |
 | U5 | コントローラ | 1 | AE-ATMEGA328-MINI | 秋月電子通商 | [110347](<https://akizukidenshi.com/catalog/g/g110347/>) |
-| U6 | オペアンプ | 1 | NJM324D | 秋月電子通商 | [114178](<https://akizukidenshi.com/catalog/g/g114178/>) |
-| U7 | オペアンプ | 1 | NJM4558DD | 秋月電子通商 | [111236](<https://akizukidenshi.com/catalog/g/g111236/>) |
+| U6 | アナログスイッチ | 1 | 74HC4066 | 秋月電子通商 | [105673](<https://akizukidenshi.com/catalog/g/g105673/>) |
+| U7 | オペアンプ | 1 | NJM324D | 秋月電子通商 | [114178](<https://akizukidenshi.com/catalog/g/g114178/>) |
+| U8, U9 | オペアンプ | 2 | NJM4558DD | 秋月電子通商 | [111236](<https://akizukidenshi.com/catalog/g/g111236/>) |
 
 ## 部品 - 基板外の部品
 
